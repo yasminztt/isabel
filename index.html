@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="pt-BR">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clinicar'te - Dra. Isabel Cunha | Ginecologista e Obstetra</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      box-sizing: border-box;
+    }
+    
+    * {
+      box-sizing: border-box;
+    }
+
+    .gradient-bg {
+      background: linear-gradient(135deg, #f0e5ed 0%, #f8f3f0 100%);
+    }
+
+    .service-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    .location-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .location-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .btn-primary {
+      transition: all 0.3s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+ </head>
+ <body class="gradient-bg"><!-- Header -->
+  <header class="shadow-md sticky top-0 z-50" style="background-color: #faf8f7;">
+   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+    <div class="flex justify-between items-center">
+     <div class="flex items-center space-x-4"><!-- Logo Space -->
+      <div class="w-16 h-16 rounded-lg bg-gradient-to-br from-pink-100 to-purple-100 border-2 flex items-center justify-center shadow-sm" style="border-color: #c79391;">
+       <div class="text-center">
+        <svg class="w-8 h-8" viewbox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="35" fill="#c79391" opacity="0.3" /> <path d="M50 25 L55 40 L70 40 L58 50 L63 65 L50 55 L37 65 L42 50 L30 40 L45 40 Z" fill="#c79391" />
+        </svg>
+       </div>
+      </div><!-- Clinic Info -->
+      <div>
+       <h1 id="clinic-name" class="text-2xl font-bold" style="color: #c79391;">Clinicar'te</h1>
+       <p id="doctor-name" class="text-sm" style="color: #5a5a5a;">Dra. Isabel Cunha</p>
+       <p id="crm-info" class="text-xs" style="color: #888888;">CRM PR 23551</p>
+      </div>
+     </div>
+     <nav class="hidden md:flex space-x-6"><a href="#inicio" class="hover:opacity-80" style="color: #5a5a5a;">Início</a> <a href="#sobre" class="hover:opacity-80" style="color: #5a5a5a;">Sobre</a> <a href="#servicos" class="hover:opacity-80" style="color: #5a5a5a;">Serviços</a> <a href="#avaliacoes" class="hover:opacity-80" style="color: #5a5a5a;">Avaliações</a> <a href="#enderecos" class="hover:opacity-80" style="color: #5a5a5a;">Endereços</a> <a href="#contato" class="hover:opacity-80" style="color: #5a5a5a;">Contato</a>
+     </nav>
+    </div>
+   </div>
+  </header><!-- Hero Section -->
+  <section id="inicio" class="py-20 px-4">
+   <div class="max-w-7xl mx-auto text-center"><!-- Doctor Photo Space -->
+    <div class="mb-12">
+     <div class="w-full max-w-2xl h-80 mx-auto mb-8 rounded-xl bg-gradient-to-br from-pink-100 to-purple-100 border-4 flex items-center justify-center shadow-xl" style="border-color: #c79391;">
+      <div class="text-center">
+       <svg class="w-24 h-24 mx-auto mb-4" viewbox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="35" r="18" fill="#c79391" opacity="0.3" /> <path d="M25 85 C25 65, 37 55, 50 55 C63 55, 75 65, 75 85 Z" fill="#c79391" opacity="0.3" />
+       </svg>
+       <p class="text-base font-medium" style="color: #c79391;">Foto da Dra. Isabel</p>
+      </div>
+     </div>
+    </div>
+    <h2 id="hero-title" class="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight" style="color: #c79391;">Cuidado integral com a saúde da mulher</h2>
+    <p id="hero-subtitle" class="text-xl mb-8" style="color: #5a5a5a;">Ginecologia e Obstetrícia com excelência e humanização</p><a href="#contato" class="btn-primary inline-block px-8 py-3 rounded-full text-white font-semibold" style="background-color: #c79391;">Agende sua Consulta</a>
+   </div>
+  </section><!-- About Section -->
+  <section id="sobre" class="py-16 px-4" style="background-color: #faf8f7;">
+   <div class="max-w-4xl mx-auto">
+    <h3 id="about-title" class="text-3xl font-bold text-center mb-8" style="color: #c79391;">Sobre a Dra. Isabel Cunha</h3>
+    <div class="text-center"><!-- Doctor Photo Space -->
+     <div class="mb-10">
+      <div class="w-80 h-64 mx-auto mb-6 rounded-xl bg-gradient-to-br from-pink-50 to-purple-50 border-3 flex items-center justify-center shadow-lg" style="border-color: #c79391;">
+       <div class="text-center">
+        <svg class="w-20 h-20 mx-auto mb-3" viewbox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="35" r="15" fill="#c79391" opacity="0.4" /> <path d="M30 80 C30 65, 40 58, 50 58 C60 58, 70 65, 70 80 Z" fill="#c79391" opacity="0.4" />
+        </svg>
+        <p class="text-base font-medium" style="color: #c79391;">Foto Profissional</p>
+       </div>
+      </div>
+     </div>
+     <p id="about-text" class="text-lg leading-relaxed mb-4" style="color: #5a5a5a;">Ginecologista e Obstetra dedicada ao cuidado integral da saúde feminina, com especialização em gestações de alto risco e parto humanizado. Comprometida em oferecer atendimento personalizado e acolhedor em todas as fases da vida da mulher.</p>
+     <p class="font-semibold" style="color: #c79391;">CRM PR 23551</p>
+    </div>
+   </div>
+  </section><!-- Services Section -->
+  <section id="servicos" class="py-16 px-4">
+   <div class="max-w-7xl mx-auto">
+    <h3 id="services-title" class="text-3xl font-bold text-center mb-12" style="color: #c79391;">Áreas de Atuação</h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"><!-- Service Card 1 -->
+     <div class="service-card bg-white rounded-lg p-6 shadow-lg">
+      <h4 class="text-xl font-bold text-center mb-3" style="color: #c79391;">Alto Risco</h4>
+      <p class="text-center" style="color: #5a5a5a;">Acompanhamento especializado para gestações de alto risco com segurança e cuidado.</p>
+     </div><!-- Service Card 2 -->
+     <div class="service-card bg-white rounded-lg p-6 shadow-lg">
+      <h4 class="text-xl font-bold text-center mb-3" style="color: #c79391;">Parto Humanizado</h4>
+      <p class="text-center" style="color: #5a5a5a;">Experiência de parto respeitosa, acolhedora e centrada na mulher.</p>
+     </div><!-- Service Card 3 -->
+     <div class="service-card bg-white rounded-lg p-6 shadow-lg">
+      <h4 class="text-xl font-bold text-center mb-3" style="color: #c79391;">Saúde da Mulher</h4>
+      <p class="text-center" style="color: #5a5a5a;">Cuidado integral em todas as fases da vida feminina.</p>
+     </div><!-- Service Card 4 -->
+     <div class="service-card bg-white rounded-lg p-6 shadow-lg">
+      <h4 class="text-xl font-bold text-center mb-3" style="color: #c79391;">Climatério</h4>
+      <p class="text-center" style="color: #5a5a5a;">Acompanhamento especializado na fase de transição hormonal.</p>
+     </div><!-- Service Card 5 -->
+     <div class="service-card bg-white rounded-lg p-6 shadow-lg">
+      <h4 class="text-xl font-bold text-center mb-3" style="color: #c79391;">Ultrassonografia Geral</h4>
+      <p class="text-center" style="color: #5a5a5a;">Exames de ultrassom para diagnóstico e acompanhamento médico.</p>
+     </div><!-- Service Card 6 -->
+     <div class="service-card bg-white rounded-lg p-6 shadow-lg">
+      <h4 class="text-xl font-bold text-center mb-3" style="color: #c79391;">Ultrassonografia de Mama</h4>
+      <p class="text-center" style="color: #5a5a5a;">Exame especializado para avaliação e prevenção da saúde mamária.</p>
+     </div><!-- Service Card 7 -->
+     <div class="service-card bg-white rounded-lg p-6 shadow-lg">
+      <h4 class="text-xl font-bold text-center mb-3" style="color: #c79391;">Ultrassonografia Obstétrica</h4>
+      <p class="text-center" style="color: #5a5a5a;">Acompanhamento do desenvolvimento fetal durante a gestação.</p>
+     </div><!-- Service Card 8 -->
+     <div class="service-card bg-white rounded-lg p-6 shadow-lg">
+      <h4 class="text-xl font-bold text-center mb-3" style="color: #8b5a7d;">Rejuvenescimento Íntimo</h4>
+      <p class="text-center" style="color: #5a5a5a;">Tratamentos modernos para bem-estar e qualidade de vida.</p>
+     </div><!-- Service Card 9 -->
+     <div class="service-card bg-white rounded-lg p-6 shadow-lg">
+      <h4 class="text-xl font-bold text-center mb-3" style="color: #8b5a7d;">Consultas Ginecológicas</h4>
+      <p class="text-center" style="color: #5a5a5a;">Exames preventivos e acompanhamento regular da saúde feminina.</p>
+     </div>
+    </div>
+   </div>
+  </section><!-- Reviews Section -->
+  <section id="avaliacoes" class="py-16 px-4" style="background-color: #faf8f7;">
+   <div class="max-w-7xl mx-auto">
+    <h3 id="reviews-title" class="text-3xl font-bold text-center mb-12" style="color: #8b5a7d;">O que dizem nossas pacientes</h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"><!-- Review Card 1 -->
+     <div class="bg-white rounded-lg p-6 shadow-lg border-l-4" style="border-left-color: #c79391;">
+      <div class="mb-4">
+       <div class="flex mb-2"><span class="text-yellow-400 text-lg">⭐⭐⭐⭐⭐</span>
+       </div>
+       <p id="review-name-1" class="font-semibold mb-2" style="color: #c79391;">Ludymila Soares Diniz</p>
+      </div>
+      <p id="review-text-1" class="text-gray-600 italic leading-relaxed">"A Dra Isabel é uma excelente profissional! Super atenciosa, explica tudo com muito cuidado, e transmite muita confiança. Eu já fui em algumas ginecologista, mas eu sempre acabava trocando pelo o fato de não sentir confiança. Já fazem dois anos que consulto com a Dra Isabel, e não troco mais!"</p>
+     </div><!-- Review Card 2 -->
+     <div class="bg-white rounded-lg p-6 shadow-lg border-l-4" style="border-left-color: #c79391;">
+      <div class="mb-4">
+       <div class="flex mb-2"><span class="text-yellow-400 text-lg">⭐⭐⭐⭐⭐</span>
+       </div>
+       <p id="review-name-2" class="font-semibold mb-2" style="color: #c79391;">Jennyfer Bueno</p>
+      </div>
+      <p id="review-text-2" class="text-gray-600 italic leading-relaxed">"Excelente Dra. Fiz um acompanhamento de pré-natal perfeito, sempre me incentivou ao parto natural, da melhor maneira possível. Tudo foi como eu imagina e no pós-parto, ela também me acompanhou. Só elogios pela profissional incrível que ela é. Indico de olhos fechados ❤️"</p>
+     </div><!-- Review Card 3 -->
+     <div class="bg-white rounded-lg p-6 shadow-lg border-l-4" style="border-left-color: #c79391;">
+      <div class="mb-4">
+       <div class="flex mb-2"><span class="text-yellow-400 text-lg">⭐⭐⭐⭐⭐</span>
+       </div>
+       <p id="review-name-3" class="font-semibold mb-2" style="color: #c79391;">Suelen Santos</p>
+      </div>
+      <p id="review-text-3" class="text-gray-600 italic leading-relaxed">"Uma excelente profissional, ser humano encantador... muito humana e dedicada. Sem dúvidas será minha Obstetra, confio de olhos fechados... já tive provas do quanto é competente. Obrigada Dra Isabel Cunha por ser uma benção em nossas vidas."</p>
+     </div><!-- Review Card 4 -->
+     <div class="bg-white rounded-lg p-6 shadow-lg border-l-4" style="border-left-color: #c79391;">
+      <div class="mb-4">
+       <div class="flex mb-2"><span class="text-yellow-400 text-lg">⭐⭐⭐⭐⭐</span>
+       </div>
+       <p id="review-name-4" class="font-semibold mb-2" style="color: #c79391;">Francielle Stoski</p>
+      </div>
+      <p id="review-text-4" class="text-gray-600 italic leading-relaxed">"Melhor médica da vida! Acompanhou toda minha gestação de alto risco. Sempre paciente, calma e sabia. Mais do que uma médica, realmente um anjo. Não troco por nenhum outro médico. Confio de olhos fechados."</p>
+     </div>
+    </div>
+   </div>
+  </section><!-- Locations Section -->
+  <section id="enderecos" class="py-16 px-4">
+   <div class="max-w-6xl mx-auto">
+    <h3 id="locations-title" class="text-3xl font-bold text-center mb-12" style="color: #c79391;">Nossos Consultórios</h3>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8"><!-- Location Card 1 -->
+     <div class="location-card bg-white rounded-lg p-8 shadow-lg border-2" style="border-color: #c79391;">
+      <div class="text-center mb-6">
+       <svg class="w-16 h-16 mx-auto mb-4" viewbox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="40" fill="#f0e5ed" /> <path d="M50 20 C35 20, 25 30, 25 45 C25 60, 50 80, 50 80 C50 80, 75 60, 75 45 C75 30, 65 20, 50 20 Z" fill="#c79391" /> <circle cx="50" cy="45" r="8" fill="white" />
+       </svg>
+       <h4 id="location-1-title" class="text-2xl font-bold mb-2" style="color: #c79391;">Curitiba</h4>
+      </div>
+      <div class="space-y-3">
+       <div class="flex items-start">
+        <svg class="w-5 h-5 mr-3 mt-1 flex-shrink-0" fill="#c79391" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+        </svg>
+        <div>
+         <p id="location-1-address" class="font-semibold" style="color: #5a5a5a;">R. Senador Xavier da Silva, nº 488</p>
+         <p id="location-1-details" class="text-sm" style="color: #888888;">Sala 108 - São Francisco - Curitiba PR</p>
+        </div>
+       </div>
+      </div>
+     </div><!-- Location Card 2 -->
+     <div class="location-card bg-white rounded-lg p-8 shadow-lg border-2" style="border-color: #c79391;">
+      <div class="text-center mb-6">
+       <svg class="w-16 h-16 mx-auto mb-4" viewbox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="40" fill="#f0e5ed" /> <path d="M50 20 C35 20, 25 30, 25 45 C25 60, 50 80, 50 80 C50 80, 75 60, 75 45 C75 30, 65 20, 50 20 Z" fill="#c79391" /> <circle cx="50" cy="45" r="8" fill="white" />
+       </svg>
+       <h4 id="location-2-title" class="text-2xl font-bold mb-2" style="color: #c79391;">Itaperuçu</h4>
+      </div>
+      <div class="space-y-3">
+       <div class="flex items-start">
+        <svg class="w-5 h-5 mr-3 mt-1 flex-shrink-0" fill="#c79391" viewbox="0 0 20 20"><path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd" />
+        </svg>
+        <div>
+         <p id="location-2-address" class="font-semibold" style="color: #5a5a5a;">R. Benedito Vieira Guimarães, nº 22</p>
+         <p id="location-2-details" class="text-sm" style="color: #888888;">Sala 10 - Centro - Itaperuçu PR</p>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section><!-- Contact Section -->
+  <section id="contato" class="py-16 px-4" style="background-color: #faf8f7;">
+   <div class="max-w-4xl mx-auto text-center">
+    <h3 id="contact-title" class="text-3xl font-bold mb-4" style="color: #8b5a7d;">Agende sua Consulta</h3>
+    <p id="contact-subtitle" class="text-lg mb-8" style="color: #5a5a5a;">Entre em contato e cuide da sua saúde</p>
+    <div class="flex flex-col md:flex-row justify-center gap-4"><a href="tel:+55" class="btn-primary inline-block px-8 py-3 rounded-full text-white font-semibold" style="background-color: #8b5a7d;">📞 Ligar</a> <a href="https://wa.me/55" target="_blank" rel="noopener noreferrer" class="btn-primary inline-block px-8 py-3 rounded-full text-white font-semibold" style="background-color: #8b5a7d;">💬 WhatsApp</a>
+    </div>
+   </div>
+  </section><!-- Floating CTA Button -->
+  <div id="floating-cta" class="fixed bottom-6 right-6 z-50 opacity-0 transform translate-y-4 transition-all duration-300 ease-in-out"><a href="#contato" class="btn-primary inline-flex items-center px-6 py-3 rounded-full text-white font-semibold shadow-lg hover:shadow-xl" style="background-color: #c79391;">
+    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 002 2z" />
+    </svg> Agende sua Consulta </a>
+  </div><!-- Footer -->
+  <footer class="py-8 px-4" style="background-color: #8b5a7d;">
+   <div class="max-w-7xl mx-auto text-center text-white">
+    <p id="footer-text" class="mb-2">© 2024 Clinicar'te. Todos os direitos reservados.</p>
+    <p class="text-sm opacity-90">Dra. Isabel Cunha - Ginecologista e Obstetra - CRM PR 23551</p>
+   </div>
+  </footer>
+  <script>
+    const defaultConfig = {
+      doctor_name: "Dra. Isabel Cunha",
+      clinic_name: "Clinicar'te",
+      crm_info: "CRM PR 23551",
+      hero_title: "Cuidado integral com a saúde da mulher",
+      hero_subtitle: "Ginecologia e Obstetrícia com excelência e humanização",
+      about_title: "Sobre a Dra. Isabel Cunha",
+      about_text: "Ginecologista e Obstetra dedicada ao cuidado integral da saúde feminina, com especialização em gestações de alto risco e parto humanizado. Comprometida em oferecer atendimento personalizado e acolhedor em todas as fases da vida da mulher.",
+      services_title: "Áreas de Atuação",
+      reviews_title: "O que dizem nossas pacientes",
+      review_name_1: "Ludymila Soares Diniz",
+      review_text_1: "A Dra Isabel é uma excelente profissional! Super atenciosa, explica tudo com muito cuidado, e transmite muita confiança. Eu já fui em algumas ginecologista, mas eu sempre acabava trocando pelo o fato de não sentir confiança. Já fazem dois anos que consulto com a Dra Isabel, e não troco mais!",
+      review_name_2: "Jennyfer Bueno",
+      review_text_2: "Excelente Dra. Fiz um acompanhamento de pré-natal perfeito, sempre me incentivou ao parto natural, da melhor maneira possível. Tudo foi como eu imagina e no pós-parto, ela também me acompanhou. Só elogios pela profissional incrível que ela é. Indico de olhos fechados ❤️",
+      review_name_3: "Suelen Santos",
+      review_text_3: "Uma excelente profissional, ser humano encantador... muito humana e dedicada. Sem dúvidas será minha Obstetra, confio de olhos fechados... já tive provas do quanto é competente. Obrigada Dra Isabel Cunha por ser uma benção em nossas vidas.",
+      review_name_4: "Francielle Stoski",
+      review_text_4: "Melhor médica da vida! Acompanhou toda minha gestação de alto risco. Sempre paciente, calma e sabia. Mais do que uma médica, realmente um anjo. Não troco por nenhum outro médico. Confio de olhos fechados.",
+      locations_title: "Nossos Consultórios",
+      location_1_title: "Curitiba",
+      location_1_address: "R. Senador Xavier da Silva, nº 488",
+      location_1_details: "Sala 108 - São Francisco - Curitiba PR",
+      location_2_title: "Itaperuçu",
+      location_2_address: "R. Benedito Vieira Guimarães, nº 22",
+      location_2_details: "Sala 10 - Centro - Itaperuçu PR",
+      contact_title: "Agende sua Consulta",
+      contact_subtitle: "Entre em contato e cuide da sua saúde",
+      footer_text: "© 2024 Clinicar'te. Todos os direitos reservados.",
+      primary_color: "#c79391",
+      background_color: "#f0e5ed",
+      surface_color: "#faf8f7",
+      text_color: "#5a5a5a",
+      secondary_text_color: "#888888",
+      font_family: "system-ui",
+      font_size: 16
+    };
+
+    async function onConfigChange(config) {
+      const customFont = config.font_family || defaultConfig.font_family;
+      const baseFontStack = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+      const fontFamily = `${customFont}, ${baseFontStack}`;
+      const baseSize = config.font_size || defaultConfig.font_size;
+      
+      const primaryColor = config.primary_color || defaultConfig.primary_color;
+      const backgroundColor = config.background_color || defaultConfig.background_color;
+      const surfaceColor = config.surface_color || defaultConfig.surface_color;
+      const textColor = config.text_color || defaultConfig.text_color;
+      const secondaryTextColor = config.secondary_text_color || defaultConfig.secondary_text_color;
+
+      document.body.style.fontFamily = fontFamily;
+      document.body.style.background = `linear-gradient(135deg, ${backgroundColor} 0%, ${surfaceColor} 100%)`;
+
+      document.getElementById('clinic-name').textContent = config.clinic_name || defaultConfig.clinic_name;
+      document.getElementById('clinic-name').style.fontSize = `${baseSize * 1.5}px`;
+      document.getElementById('clinic-name').style.color = primaryColor;
+      
+      document.getElementById('doctor-name').textContent = config.doctor_name || defaultConfig.doctor_name;
+      document.getElementById('doctor-name').style.fontSize = `${baseSize * 0.875}px`;
+      document.getElementById('doctor-name').style.color = textColor;
+      
+      document.getElementById('crm-info').textContent = config.crm_info || defaultConfig.crm_info;
+      document.getElementById('crm-info').style.fontSize = `${baseSize * 0.75}px`;
+      document.getElementById('crm-info').style.color = secondaryTextColor;
+
+      const navLinks = document.querySelectorAll('nav a');
+      navLinks.forEach(link => {
+        link.style.color = textColor;
+        link.style.fontSize = `${baseSize}px`;
+      });
+
+      document.getElementById('hero-title').textContent = config.hero_title || defaultConfig.hero_title;
+      document.getElementById('hero-title').style.fontSize = `${baseSize * 3}px`;
+      document.getElementById('hero-title').style.color = primaryColor;
+      
+      document.getElementById('hero-subtitle').textContent = config.hero_subtitle || defaultConfig.hero_subtitle;
+      document.getElementById('hero-subtitle').style.fontSize = `${baseSize * 1.25}px`;
+      document.getElementById('hero-subtitle').style.color = textColor;
+
+      const ctaButtons = document.querySelectorAll('.btn-primary');
+      ctaButtons.forEach(btn => {
+        btn.style.backgroundColor = primaryColor;
+        btn.style.fontSize = `${baseSize}px`;
+      });
+
+      // Update floating CTA button color
+      const floatingCTA = document.querySelector('#floating-cta .btn-primary');
+      if (floatingCTA) {
+        floatingCTA.style.backgroundColor = primaryColor;
+        floatingCTA.style.fontSize = `${baseSize * 0.875}px`;
+      }
+
+      const aboutSection = document.querySelector('#sobre');
+      aboutSection.style.backgroundColor = surfaceColor;
+
+      document.getElementById('about-title').textContent = config.about_title || defaultConfig.about_title;
+      document.getElementById('about-title').style.fontSize = `${baseSize * 1.875}px`;
+      document.getElementById('about-title').style.color = primaryColor;
+      
+      document.getElementById('about-text').textContent = config.about_text || defaultConfig.about_text;
+      document.getElementById('about-text').style.fontSize = `${baseSize * 1.125}px`;
+      document.getElementById('about-text').style.color = textColor;
+
+      document.getElementById('services-title').textContent = config.services_title || defaultConfig.services_title;
+      document.getElementById('services-title').style.fontSize = `${baseSize * 1.875}px`;
+      document.getElementById('services-title').style.color = primaryColor;
+
+      document.getElementById('reviews-title').textContent = config.reviews_title || defaultConfig.reviews_title;
+      document.getElementById('reviews-title').style.fontSize = `${baseSize * 1.875}px`;
+      document.getElementById('reviews-title').style.color = primaryColor;
+
+      document.getElementById('review-name-1').textContent = config.review_name_1 || defaultConfig.review_name_1;
+      document.getElementById('review-name-1').style.fontSize = `${baseSize * 1.125}px`;
+      document.getElementById('review-name-1').style.color = primaryColor;
+      
+      document.getElementById('review-text-1').textContent = `"${config.review_text_1 || defaultConfig.review_text_1}"`;
+      document.getElementById('review-text-1').style.fontSize = `${baseSize * 0.875}px`;
+      document.getElementById('review-text-1').style.color = textColor;
+
+      document.getElementById('review-name-2').textContent = config.review_name_2 || defaultConfig.review_name_2;
+      document.getElementById('review-name-2').style.fontSize = `${baseSize * 1.125}px`;
+      document.getElementById('review-name-2').style.color = primaryColor;
+      
+      document.getElementById('review-text-2').textContent = `"${config.review_text_2 || defaultConfig.review_text_2}"`;
+      document.getElementById('review-text-2').style.fontSize = `${baseSize * 0.875}px`;
+      document.getElementById('review-text-2').style.color = textColor;
+
+      document.getElementById('review-name-3').textContent = config.review_name_3 || defaultConfig.review_name_3;
+      document.getElementById('review-name-3').style.fontSize = `${baseSize * 1.125}px`;
+      document.getElementById('review-name-3').style.color = primaryColor;
+      
+      document.getElementById('review-text-3').textContent = `"${config.review_text_3 || defaultConfig.review_text_3}"`;
+      document.getElementById('review-text-3').style.fontSize = `${baseSize * 0.875}px`;
+      document.getElementById('review-text-3').style.color = textColor;
+
+      document.getElementById('review-name-4').textContent = config.review_name_4 || defaultConfig.review_name_4;
+      document.getElementById('review-name-4').style.fontSize = `${baseSize * 1.125}px`;
+      document.getElementById('review-name-4').style.color = primaryColor;
+      
+      document.getElementById('review-text-4').textContent = `"${config.review_text_4 || defaultConfig.review_text_4}"`;
+      document.getElementById('review-text-4').style.fontSize = `${baseSize * 0.875}px`;
+      document.getElementById('review-text-4').style.color = textColor;
+
+      const serviceCards = document.querySelectorAll('.service-card');
+      serviceCards.forEach(card => {
+        card.style.backgroundColor = surfaceColor;
+        const title = card.querySelector('h4');
+        const text = card.querySelector('p');
+        if (title) {
+          title.style.fontSize = `${baseSize * 1.25}px`;
+          title.style.color = primaryColor;
+        }
+        if (text) {
+          text.style.fontSize = `${baseSize}px`;
+          text.style.color = textColor;
+        }
+      });
+
+      // Locations section
+      document.getElementById('locations-title').textContent = config.locations_title || defaultConfig.locations_title;
+      document.getElementById('locations-title').style.fontSize = `${baseSize * 1.875}px`;
+      document.getElementById('locations-title').style.color = primaryColor;
+
+      document.getElementById('location-1-title').textContent = config.location_1_title || defaultConfig.location_1_title;
+      document.getElementById('location-1-title').style.fontSize = `${baseSize * 1.5}px`;
+      document.getElementById('location-1-title').style.color = primaryColor;
+
+      document.getElementById('location-1-address').textContent = config.location_1_address || defaultConfig.location_1_address;
+      document.getElementById('location-1-address').style.fontSize = `${baseSize}px`;
+      document.getElementById('location-1-address').style.color = textColor;
+
+      document.getElementById('location-1-details').textContent = config.location_1_details || defaultConfig.location_1_details;
+      document.getElementById('location-1-details').style.fontSize = `${baseSize * 0.875}px`;
+      document.getElementById('location-1-details').style.color = secondaryTextColor;
+
+      document.getElementById('location-2-title').textContent = config.location_2_title || defaultConfig.location_2_title;
+      document.getElementById('location-2-title').style.fontSize = `${baseSize * 1.5}px`;
+      document.getElementById('location-2-title').style.color = primaryColor;
+
+      document.getElementById('location-2-address').textContent = config.location_2_address || defaultConfig.location_2_address;
+      document.getElementById('location-2-address').style.fontSize = `${baseSize}px`;
+      document.getElementById('location-2-address').style.color = textColor;
+
+      document.getElementById('location-2-details').textContent = config.location_2_details || defaultConfig.location_2_details;
+      document.getElementById('location-2-details').style.fontSize = `${baseSize * 0.875}px`;
+      document.getElementById('location-2-details').style.color = secondaryTextColor;
+
+      const locationCards = document.querySelectorAll('.location-card');
+      locationCards.forEach(card => {
+        card.style.backgroundColor = surfaceColor;
+        card.style.borderColor = primaryColor;
+      });
+
+      const contactSection = document.querySelector('#contato');
+      contactSection.style.backgroundColor = surfaceColor;
+
+      document.getElementById('contact-title').textContent = config.contact_title || defaultConfig.contact_title;
+      document.getElementById('contact-title').style.fontSize = `${baseSize * 1.875}px`;
+      document.getElementById('contact-title').style.color = primaryColor;
+      
+      document.getElementById('contact-subtitle').textContent = config.contact_subtitle || defaultConfig.contact_subtitle;
+      document.getElementById('contact-subtitle').style.fontSize = `${baseSize * 1.125}px`;
+      document.getElementById('contact-subtitle').style.color = textColor;
+
+      const footer = document.querySelector('footer');
+      footer.style.backgroundColor = primaryColor;
+      
+      document.getElementById('footer-text').textContent = config.footer_text || defaultConfig.footer_text;
+      document.getElementById('footer-text').style.fontSize = `${baseSize}px`;
+
+      const svgPaths = document.querySelectorAll('svg path, svg circle[fill="#8b5a7d"], svg rect[fill="#8b5a7d"]');
+      svgPaths.forEach(path => {
+        if (path.getAttribute('fill') === '#8b5a7d') {
+          path.setAttribute('fill', primaryColor);
+        }
+      });
+
+      const svgBackgrounds = document.querySelectorAll('svg circle[fill="#f0e5ed"], svg path[fill="#f0e5ed"]');
+      svgBackgrounds.forEach(bg => {
+        if (bg.getAttribute('fill') === '#f0e5ed') {
+          bg.setAttribute('fill', backgroundColor);
+        }
+      });
+    }
+
+    // Floating CTA Button functionality
+    function handleFloatingCTA() {
+      const floatingCTA = document.getElementById('floating-cta');
+      const heroSection = document.getElementById('inicio');
+      
+      function toggleFloatingCTA() {
+        const heroBottom = heroSection.offsetTop + heroSection.offsetHeight;
+        const scrollPosition = window.scrollY;
+        
+        if (scrollPosition > heroBottom) {
+          floatingCTA.style.opacity = '1';
+          floatingCTA.style.transform = 'translateY(0)';
+        } else {
+          floatingCTA.style.opacity = '0';
+          floatingCTA.style.transform = 'translateY(16px)';
+        }
+      }
+      
+      window.addEventListener('scroll', toggleFloatingCTA);
+      toggleFloatingCTA(); // Check initial state
+    }
+    
+    // Initialize floating CTA when page loads
+    document.addEventListener('DOMContentLoaded', handleFloatingCTA);
+
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities: (config) => ({
+          recolorables: [
+            {
+              get: () => config.primary_color || defaultConfig.primary_color,
+              set: (value) => {
+                config.primary_color = value;
+                window.elementSdk.setConfig({ primary_color: value });
+              }
+            },
+            {
+              get: () => config.background_color || defaultConfig.background_color,
+              set: (value) => {
+                config.background_color = value;
+                window.elementSdk.setConfig({ background_color: value });
+              }
+            },
+            {
+              get: () => config.surface_color || defaultConfig.surface_color,
+              set: (value) => {
+                config.surface_color = value;
+                window.elementSdk.setConfig({ surface_color: value });
+              }
+            },
+            {
+              get: () => config.text_color || defaultConfig.text_color,
+              set: (value) => {
+                config.text_color = value;
+                window.elementSdk.setConfig({ text_color: value });
+              }
+            },
+            {
+              get: () => config.secondary_text_color || defaultConfig.secondary_text_color,
+              set: (value) => {
+                config.secondary_text_color = value;
+                window.elementSdk.setConfig({ secondary_text_color: value });
+              }
+            }
+          ],
+          borderables: [],
+          fontEditable: {
+            get: () => config.font_family || defaultConfig.font_family,
+            set: (value) => {
+              config.font_family = value;
+              window.elementSdk.setConfig({ font_family: value });
+            }
+          },
+          fontSizeable: {
+            get: () => config.font_size || defaultConfig.font_size,
+            set: (value) => {
+              config.font_size = value;
+              window.elementSdk.setConfig({ font_size: value });
+            }
+          }
+        }),
+        mapToEditPanelValues: (config) => new Map([
+          ["doctor_name", config.doctor_name || defaultConfig.doctor_name],
+          ["clinic_name", config.clinic_name || defaultConfig.clinic_name],
+          ["crm_info", config.crm_info || defaultConfig.crm_info],
+          ["hero_title", config.hero_title || defaultConfig.hero_title],
+          ["hero_subtitle", config.hero_subtitle || defaultConfig.hero_subtitle],
+          ["about_title", config.about_title || defaultConfig.about_title],
+          ["about_text", config.about_text || defaultConfig.about_text],
+          ["services_title", config.services_title || defaultConfig.services_title],
+          ["reviews_title", config.reviews_title || defaultConfig.reviews_title],
+          ["review_name_1", config.review_name_1 || defaultConfig.review_name_1],
+          ["review_text_1", config.review_text_1 || defaultConfig.review_text_1],
+          ["review_name_2", config.review_name_2 || defaultConfig.review_name_2],
+          ["review_text_2", config.review_text_2 || defaultConfig.review_text_2],
+          ["review_name_3", config.review_name_3 || defaultConfig.review_name_3],
+          ["review_text_3", config.review_text_3 || defaultConfig.review_text_3],
+          ["review_name_4", config.review_name_4 || defaultConfig.review_name_4],
+          ["review_text_4", config.review_text_4 || defaultConfig.review_text_4],
+          ["locations_title", config.locations_title || defaultConfig.locations_title],
+          ["location_1_title", config.location_1_title || defaultConfig.location_1_title],
+          ["location_1_address", config.location_1_address || defaultConfig.location_1_address],
+          ["location_1_details", config.location_1_details || defaultConfig.location_1_details],
+          ["location_2_title", config.location_2_title || defaultConfig.location_2_title],
+          ["location_2_address", config.location_2_address || defaultConfig.location_2_address],
+          ["location_2_details", config.location_2_details || defaultConfig.location_2_details],
+          ["contact_title", config.contact_title || defaultConfig.contact_title],
+          ["contact_subtitle", config.contact_subtitle || defaultConfig.contact_subtitle],
+          ["footer_text", config.footer_text || defaultConfig.footer_text]
+        ])
+      });
+    }
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'997ee27084277e12',t:'MTc2MjAzNjcyOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
+
